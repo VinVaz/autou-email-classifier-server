@@ -2,10 +2,10 @@ from fastapi import APIRouter
 from fastapi import status
 from fastapi import Response
 
-from models import dto
-from services import user_service
-from core.security import session
-from core import dependencies
+from app.models import dto
+from app.services import user_service
+from app.core.security import session
+from app.core import dependencies
 
 
 router = APIRouter(

@@ -1,5 +1,5 @@
 from fastapi.middleware.cors import CORSMiddleware
-from core.config import config
+from app.core.config import config
 
 def add(app):
     app.add_middleware(

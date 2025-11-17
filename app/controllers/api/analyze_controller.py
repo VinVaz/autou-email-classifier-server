@@ -1,6 +1,6 @@
 from fastapi import APIRouter, UploadFile, File, Form, HTTPException
 from fastapi.responses import JSONResponse
-from services.mock_service import load_mock
+from app.services.mock_service import load_mock
 import uuid
 from datetime import datetime
 

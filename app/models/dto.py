@@ -3,7 +3,7 @@ from datetime import datetime
 from pydantic import BaseModel
 from pydantic import Field
 
-from models.enums import UserRole
+from app.models.enums import UserRole
 
 # USER
 class UserCreateDTO(BaseModel):
