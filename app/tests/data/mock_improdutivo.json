@@ -1,0 +1,36 @@
+{
+  "request_id": "mock-id",
+  "status": "processed",
+  "received_at": "2025-01-01T12:00:00Z",
+  "input_preview": "",
+  "language": "pt-BR",
+  "category": "Improdutivo",
+  "category_confidence": 0.99,
+  "predictions": [
+    { "label": "Improdutivo", "score": 0.99 },
+    { "label": "Produtivo", "score": 0.01 }
+  ],
+  "urgency": "low",
+  "sentiment": { "label": "positive", "score": 0.95 },
+  "detected_actions": [],
+  "entities": {
+    "names": [],
+    "case_ids": [],
+    "dates": [],
+    "emails": [],
+    "companies": []
+  },
+  "attachments": [],
+  "suggested_replies": {
+    "short": "Obrigado! Boas festas para você também 🎄",
+    "formal": "Agradecemos sua mensagem. Boas festas e um excelente ano novo!",
+    "detailed": null,
+    "template_id": "tpl_thanks_festive",
+    "confidence": 0.88,
+    "action_suggestion": "no_action"
+  },
+  "summary": "Mensagem de felicitações — não requer ação.",
+  "processing_ms": 12,
+  "model": "mock-ai-v1",
+  "notes": "mock response"
+}

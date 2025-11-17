@@ -1,0 +1,38 @@
+# Environment variables
+.env
+.env.*
+
+# Virtual environments
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# SQLite database
+db.sqlite
+db.sqlite3
+
+# VSCode settings (optional)
+.vscode/
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Testing cache
+.pytest_cache/
+
+# Log files
+*.log
+
+# IDE and OS files
+.DS_Store
+Thumbs.db

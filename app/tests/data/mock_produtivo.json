@@ -1,0 +1,41 @@
+{
+  "request_id": "mock_id",
+  "status": "processed",
+  "received_at": "2025-01-01T12:00:00Z",
+  "input_preview": "",
+  "language": "pt-BR",
+  "category": "Produtivo",
+  "category_confidence": 0.94,
+  "predictions": [
+    { "label": "Produtivo", "score": 0.94 },
+    { "label": "Improdutivo", "score": 0.06 }
+  ],
+  "urgency": "high",
+  "sentiment": { "label": "neutral", "score": 0.18 },
+  "detected_actions": [
+    { "action": "request_status_update", "confidence": 0.98 }
+  ],
+  "entities": {
+    "names": ["João Pereira"],
+    "case_ids": ["#12345"],
+    "dates": ["2025-11-09"],
+    "emails": ["joao.pereira@cliente.com"],
+    "companies": []
+  },
+  "attachments": [],
+  "suggested_replies": {
+    "short": "Olá João — Recebemos sua solicitação. Vamos verificar o status do processo #12345 e retornamos em até 24h.",
+    "formal": "Prezado Sr. João Pereira,\n\nConfirmamos o recebimento de sua mensagem a respeito do processo #12345. Nossa equipe está verificando e forneceremos uma posição até 24 horas úteis.\n\nAtenciosamente,\nEquipe de Suporte",
+    "detailed": "Olá João — Obrigado pelo contato. Localizamos seu processo #12345 e identificamos que os documentos foram recebidos em 09/11/2025. Encaminhei ao time responsável; você receberá atualização até o final do próximo dia útil.",
+    "template_id": "tpl_status_update_v1",
+    "confidence": 0.91,
+    "action_suggestion": "create_ticket_and_assign"
+  },
+  "summary": "Cliente solicita atualização sobre processo #12345; menciona envio de documentos semana passada.",
+  "visual_highlights": [
+    { "type": "highlight", "text": "#12345", "start": 55, "end": 61 }
+  ],
+  "processing_ms": 45,
+  "model": "mock-ai-v1",
+  "notes": "mock response"
+}
